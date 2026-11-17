@@ -884,11 +884,34 @@ a {
   background: var(--bg-elevated);
   border-bottom: 1px solid var(--border);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
+  gap: 8px;
   font-size: 0.84rem;
   font-weight: 600;
   color: var(--text-main);
+}
+
+.cert-group-row {
+  padding: 11px 24px;
+  background: var(--bg-elevated);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.cert-group-meta {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--text-muted);
+  font-weight: 500;
 }
 
 .cert-row {
@@ -896,7 +919,7 @@ a {
   grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.2fr) 130px 90px;
   gap: 16px;
   align-items: center;
-  padding: 14px 24px;
+  padding: 13px 24px;
   border-bottom: 1px solid var(--border);
   font-size: 0.87rem;
 }
@@ -1206,7 +1229,7 @@ a {
           </h1>
 
           <p class="hero-lead">
-            Sou <strong>Jonathan Campos Cusandei</strong>. Uno a formação em <strong>Administração pela UFJF</strong> e o <strong>Técnico em Finanças pelo SENAC (800h)</strong> à execução prática em análise de indicadores (Power BI, Excel Avançado, modelagem econométrica), sistemas ERP (TOTVS e Desbravador) e automação operacional com Python, n8n e APIs REST.
+            Sou <strong>Jonathan Campos Cusandei</strong>. Uno a formação em <strong>Administração pela UFJF</strong> (TCC aprovado em 11/2026) e o <strong>Técnico em Finanças pelo SENAC (800h)</strong> à execução prática em Ciência de Dados (FGV), Power BI, SQL, Excel Avançado, modelagem econométrica, sistemas ERP (TOTVS e Desbravador) e automação operacional com Python, Azure AI, n8n e APIs REST.
           </p>
 
           <div class="hero-cta-row">
@@ -1226,10 +1249,10 @@ a {
           <div class="academic-note">
             <div class="academic-note-header">
               <span>Situação Acadêmica — Bacharelado em Administração (UFJF)</span>
-              <span class="academic-note-tag">TCC Defendido em 12/11/2026</span>
+              <span class="academic-note-tag">TCC Aprovado em 12/11/2026</span>
             </div>
             <p>
-              Grade curricular (3.045h) e defesa de Trabalho de Conclusão de Curso concluídas, sem pendências de disciplinas presenciais e com disponibilidade total de horário (colação de grau oficial em fevereiro, com possibilidade de antecipação).
+              Trabalho de Conclusão de Curso (TCC) apresentado e aprovado pela banca avaliadora em 12 de novembro de 2026, com grade curricular de 3.045h em conclusão neste último período, sem pendências presenciais e com disponibilidade imediata para horário integral (colação de grau oficial prevista para fevereiro, com possibilidade de antecipação).
             </p>
           </div>
         </div>
@@ -1268,7 +1291,7 @@ a {
                 <svg class="icon" viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
                 <span>Pasta de Certificados e Diplomas</span>
               </div>
-              <span class="hub-item-meta">+6.100h ↗</span>
+              <span class="hub-item-meta">6.336,5h ↗</span>
             </a>
 
             <a href="https://www.linkedin.com/in/jonathancusandei/" target="_blank" rel="noopener" class="hub-item">
@@ -1316,9 +1339,9 @@ a {
           <div class="metric-sub">2.913 atendimentos e 1.396 oportunidades analisadas em auditoria de funil hoteleiro.</div>
         </div>
         <div class="metric-cell">
-          <div class="metric-number">+6.100h</div>
+          <div class="metric-number">6.336,5h</div>
           <div class="metric-title">Carga Horária Comprovada</div>
-          <div class="metric-sub">3.045h no Bacharelado na UFJF + 3.100h em formações técnicas (SENAC, SENAI, IFMG).</div>
+          <div class="metric-sub">3.045h na Graduação UFJF + 3.291,5h em técnico e cursos (FGV, Bradesco, SENAC, SENAI, IFMG).</div>
         </div>
         <div class="metric-cell">
           <div class="metric-number">10 Cases</div>
@@ -1588,12 +1611,12 @@ a {
               <h3>Dados, BI & Estatística</h3>
             </div>
             <ul class="skill-list">
-              <li><span>Microsoft Power BI</span><span class="skill-level">SENAC 40h</span></li>
-              <li><span>Power Query (ETL) & DAX</span><span class="skill-level">Prático</span></li>
+              <li><span>Microsoft Power BI & DAX</span><span class="skill-level">SENAC · Bradesco</span></li>
+              <li><span>Ciência de Dados</span><span class="skill-level">FGV 60h</span></li>
+              <li><span>SQL & Banco de Dados</span><span class="skill-level">FGV · Bradesco</span></li>
               <li><span>Excel Avançado & VBA</span><span class="skill-level">IFMG 40h</span></li>
-              <li><span>Python (pandas / statsmodels)</span><span class="skill-level">Prático</span></li>
+              <li><span>Python (pandas / statsmodels)</span><span class="skill-level">Prático · 18h</span></li>
               <li><span>Jamovi (Regressão / VIF)</span><span class="skill-level">Avançado</span></li>
-              <li><span>SQLite / Consultas SQL</span><span class="skill-level">Prático</span></li>
               <li><span>Meta Ads Analytics</span><span class="skill-level">API</span></li>
             </ul>
           </div>
@@ -1620,12 +1643,12 @@ a {
               <h3>Automação, IA & Código</h3>
             </div>
             <ul class="skill-list">
+              <li><span>Microsoft Azure AI (AI-900)</span><span class="skill-level">Bradesco/MS 16h</span></li>
+              <li><span>Soluções de IA no GitHub</span><span class="skill-level">Bradesco/MS 15h</span></li>
               <li><span>Workflows n8n</span><span class="skill-level">Avançado</span></li>
+              <li><span>Agentes de IA & Prompting</span><span class="skill-level">11 cert. (32h)</span></li>
               <li><span>Integração APIs REST & JSON</span><span class="skill-level">Avançado</span></li>
-              <li><span>Agentes de IA & Prompting</span><span class="skill-level">Avançado</span></li>
-              <li><span>Automação Documental (PDF)</span><span class="skill-level">Python</span></li>
-              <li><span>Integração API ZapSign</span><span class="skill-level">Prático</span></li>
-              <li><span>RPA & Web Scraping</span><span class="skill-level">Playwright</span></li>
+              <li><span>Automação PDF, RPA & ZapSign</span><span class="skill-level">Python</span></li>
               <li><span>Desenvolvimento Web</span><span class="skill-level">HTML/CSS/JS</span></li>
             </ul>
           </div>
@@ -1808,7 +1831,7 @@ a {
           <div class="section-head-left">
             <h2 class="section-title">Formação Acadêmica & Certificações</h2>
             <p class="section-desc">
-              Mais de <strong>6.100 horas</strong> de formação comprovada — unindo o Bacharelado em Administração pela UFJF (3.045h) ao ensino técnico e complementar (3.100h+).
+              <strong>6.336,5 horas</strong> de formação comprovada — unindo o Bacharelado em Administração pela UFJF (<strong>3.045h</strong>, TCC aprovado em 12/11/2026) ao ensino técnico (SENAC 800h) e <strong>2.491,5h</strong> em certificações complementares (FGV Online, Fundação Bradesco / Microsoft, SENAC, SENAI, IFMG, Fundação Renova e XP).
             </p>
           </div>
           <a href="https://drive.google.com/drive/folders/1a7LQ4NkBHIOzWLHPlceOv_vfF8xGvp0C?usp=sharing" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
@@ -1823,12 +1846,12 @@ a {
             <div>
               <div class="edu-featured-top">
                 <span>Ensino Superior Federal</span>
-                <span>Defesa TCC: 12/11/2026</span>
+                <span>TCC Aprovado · 12/11/2026</span>
               </div>
               <h3>Bacharelado em Administração</h3>
               <div class="edu-inst">Universidade Federal de Juiz de Fora (UFJF – Campus GV)</div>
               <p class="edu-desc">
-                Formação superior em Administração (3.045 horas totais entre disciplinas obrigatórias, eletivas, opcionais e atividades curriculares), com defesa do TCC realizada em 12 de novembro de 2026 e aprovação encaminhada em todas as disciplinas. Disponibilidade imediata para horário integral.
+                Formação superior em Administração (3.045 horas totais entre disciplinas obrigatórias, eletivas, opcionais e atividades curriculares), com Trabalho de Conclusão de Curso (TCC) apresentado e aprovado pela banca em 12 de novembro de 2026 e aprovação encaminhada nas disciplinas do último período. Colação de grau oficial prevista para fevereiro (disponibilidade imediata para trabalho em horário integral).
               </p>
             </div>
             <div class="edu-foot">
@@ -1860,7 +1883,26 @@ a {
         <div class="cert-ledger">
           <div class="cert-ledger-head">
             <span>Certificações Complementares, Formações Profissionais & Honrarias</span>
-            <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">Total complementar: +3.100h</span>
+            <span style="font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">Cursos complementares: 2.491,5h · Técnico + Cursos: 3.291,5h</span>
+          </div>
+
+          <div class="cert-group-row">
+            <span>1. Ciência de Dados, Business Intelligence, SQL & Programação</span>
+            <span class="cert-group-meta">8 certificações · 206h</span>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Introdução à Ciência de Dados (Nível de Atualização)</div>
+            <div class="cert-row-inst">FGV Online (Fundação Getulio Vargas)</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">60h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">SQL – Structured Query Language (Nível de Atualização)</div>
+            <div class="cert-row-inst">FGV Online (Fundação Getulio Vargas)</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">24h</div>
           </div>
 
           <div class="cert-row">
@@ -1875,6 +1917,135 @@ a {
             <div class="cert-row-inst">IFMG – Campus Ibirité</div>
             <div class="cert-row-date">04/2022 – 06/2022</div>
             <div class="cert-row-hours">40h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Linguagem de Programação Python – Básico</div>
+            <div class="cert-row-inst">Fundação Bradesco (Escola Virtual)</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">18h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Administrando Banco de Dados</div>
+            <div class="cert-row-inst">Fundação Bradesco (Escola Virtual)</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">15h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Introdução à Análise de Dados – Microsoft Power BI</div>
+            <div class="cert-row-inst">Fundação Bradesco (Escola Virtual)</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">5h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Análise de Dados no Power BI</div>
+            <div class="cert-row-inst">Fundação Bradesco (Escola Virtual)</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">4h</div>
+          </div>
+
+          <div class="cert-group-row">
+            <span>2. Inteligência Artificial, Cloud Azure & Engenharia no GitHub</span>
+            <span class="cert-group-meta">13 certificações · 63h</span>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">AI-900 – Fundamentos de IA no Azure</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">16h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Soluções de IA no GitHub</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">15h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">FluêncIA em Inteligência Artificial</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">4h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Inteligência Artificial para Pequenas e Médias Empresas</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">4h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Inteligência Artificial para Educadores</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">4h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Inteligência Artificial para Estudantes</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">4h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Inteligência Artificial para ONGs</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">4h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Comunicação e Mobilização com IA</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">2h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">Ética na Era da IA</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">2h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">IA na Prática: Como Dados Bem Estruturados Fazem a Diferença</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">2h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">IA para Profissionais da Justiça</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">2h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">IA para Profissionais do Direito</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">2h</div>
+          </div>
+
+          <div class="cert-row">
+            <div class="cert-row-title">IA para seu Novo Emprego: Do Currículo à Entrevista</div>
+            <div class="cert-row-inst">Fundação Bradesco | Microsoft</div>
+            <div class="cert-row-date">11/2026</div>
+            <div class="cert-row-hours">2h</div>
+          </div>
+
+          <div class="cert-group-row">
+            <span>3. Formações Profissionais, Gestão, Finanças & Honrarias</span>
+            <span class="cert-group-meta">6 formações · 2.222,5h + honrarias</span>
           </div>
 
           <div class="cert-row">
@@ -2108,7 +2279,7 @@ const CASE_STUDIES = {
     ],
     results: [
       "Validação empírica da demanda local e comprovação da viabilidade econômico-financeira do modelo híbrido (restaurante físico + delivery programado e assinaturas).",
-      "Defesa realizada em 12 de novembro de 2026 no Bacharelado em Administração da UFJF."
+      "Trabalho de Conclusão de Curso (TCC) apresentado e aprovado pela banca avaliadora em 12 de novembro de 2026 no Bacharelado em Administração da UFJF."
     ],
     tools: ["Plano de Negócios", "Viabilidade Financeira (VPL, TIR, Payback)", "Pesquisa de Mercado (N=156)", "Python (Análise de Dados)", "Business Model Canvas", "Engenharia de Operações"]
   },

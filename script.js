@@ -1,19 +1,14 @@
-/* ==========================================================================
-   SCRIPT & BASE DE DADOS DE PROJETOS — JONATHAN CAMPOS CUSANDEI
-   ========================================================================== */
-
 const PROFILE_LINKS = {
   linkedin: "https://www.linkedin.com/in/jonathancusandei/",
   instagram: "https://www.instagram.com/jonathan.campos.c/",
   whatsapp: "https://wa.me/5533984219646",
   email: "mailto:jonathancusandei@gmail.com",
-  // Se desejar apontar direto para o link compartilhado da pasta "05 - Certificados" no Google Drive, basta colar abaixo:
   driveCertificados: "https://drive.google.com/drive/folders/1a7LQ4NkBHIOzWLHPlceOv_vfF8xGvp0C?usp=sharing"
 };
 
 const CASE_STUDIES = {
   "vale-silvestre": {
-    badge: "Automação, IA & Revenue Operations",
+    badge: "Revenue Operations & Dados",
     date: "Out/2026 – Atual",
     title: "Auditoria de Funil Comercial/IA, Integração de Sistemas & Catálogo Web — Pousada Vale Silvestre Eco Park",
     client: "Pousada Vale Silvestre Eco Park (Hotelaria, Eventos & Lazer)",
@@ -34,7 +29,7 @@ const CASE_STUDIES = {
   },
 
   "agente-juridico": {
-    badge: "Agentes de IA & Automação Python",
+    badge: "Automação Python & API REST",
     date: "Set/2026",
     title: "Arquitetura de Agentes de IA & Automação de Contratos via ZapSign — Escritório Dr. Rafael Siqueira",
     client: "Escritório de Advocacia Dr. Rafael Siqueira Rodrigues",
@@ -53,7 +48,7 @@ const CASE_STUDIES = {
   },
 
   "gv-digital-n8n": {
-    badge: "Automação, n8n & Engenharia de CRM",
+    badge: "Engenharia de Workflows & CRM",
     date: "Mar/2025 – 2026",
     title: "Ecossistema de Workflows n8n, Integração de APIs, DeskcommCRM & Monitoramento em Tempo Real",
     client: "GV Digital Solution & Projetos de Consultoria Técnica",
@@ -72,7 +67,7 @@ const CASE_STUDIES = {
   },
 
   "trafego-seo-gmn": {
-    badge: "BI de Marketing, Meta Ads & Automação SEO",
+    badge: "Marketing Analytics & Automação",
     date: "2025 – 2026",
     title: "Business Intelligence para Tráfego Pago (Meta Ads API) & Pipeline Automatizado de SEO Local (GMN)",
     client: "DANAY (Brand & Beachwear), Helton Fontes, Redes de Supermercados & Clínicas",
@@ -90,8 +85,8 @@ const CASE_STUDIES = {
   },
 
   "artigo-recuperacao-b3": {
-    badge: "Finanças Corporativas & Contabilidade Societária",
-    date: "2026 • Pesquisa UFJF",
+    badge: "Finanças Corporativas & Contabilidade",
+    date: "2026 · Pesquisa UFJF",
     title: "Análise da Eficácia da Recuperação Judicial na Reestruturação Econômico-Financeira na B3 (2022–2025)",
     client: "Pesquisa Científica em Finanças Corporativas — UFJF",
     problem: "Avaliar empiricamente se o instituto da Recuperação Judicial (Lei nº 11.101/2005) tem sido eficaz para restaurar a solvência, liquidez e rentabilidade operacional de companhias abertas brasileiras listadas na B3 no período pós-choque de juros (2022 a 2025).",
@@ -108,8 +103,8 @@ const CASE_STUDIES = {
   },
 
   "econometria-banco-horizonte": {
-    badge: "Econometria, Estatística & Python/Jamovi",
-    date: "2026 • UFJF",
+    badge: "Econometria & Métodos Quantitativos",
+    date: "2026 · UFJF",
     title: "Modelagem Econométrica (Regressão Linear Múltipla) & Diagnóstico de Multicolinearidade — Caso Banco Horizonte",
     client: "Métodos Quantitativos Aplicados à Administração — UFJF",
     problem: "Identificar estatisticamente quais variáveis socioeconômicas e comportamentais determinam o volume total investido por clientes do Banco Horizonte (n = 180) para orientar políticas de segmentação, assessoria financeira e alocação de marketing.",
@@ -127,8 +122,8 @@ const CASE_STUDIES = {
   },
 
   "tcc-startup-nourish": {
-    badge: "Plano de Negócios, Pesquisa de Mercado & Finanças",
-    date: "2026 • TCC Graduação UFJF",
+    badge: "TCC · Viabilidade Econômico-Financeira",
+    date: "2026 · TCC Graduação UFJF",
     title: "TCC: Plano de Negócios e Viabilidade Econômico-Financeira para a Startup Nourish Ltda.",
     client: "Trabalho de Conclusão de Curso em Administração — UFJF (Orientador: Prof. Dr. Renato Antônio de Almeida)",
     problem: "Consumidores com restrições alimentares severas (doença celíaca, intolerância à lactose, alergias) e público fitness em Governador Valadares enfrentam alto risco de contaminação cruzada e baixa transparência nutricional no mercado local de refeições.",
@@ -139,14 +134,14 @@ const CASE_STUDIES = {
     ],
     results: [
       "Validação empírica da demanda local e comprovação da viabilidade econômico-financeira do modelo híbrido (restaurante físico + delivery programado e assinaturas).",
-      "Apresentação de banca de conclusão do Bacharelado em Administração na UFJF."
+      "Trabalho de Conclusão de Curso (TCC) apresentado e aprovado pela banca avaliadora em 12 de novembro de 2026 no Bacharelado em Administração da UFJF."
     ],
     tools: ["Plano de Negócios", "Viabilidade Financeira (VPL, TIR, Payback)", "Pesquisa de Mercado (N=156)", "Python (Análise de Dados)", "Business Model Canvas", "Engenharia de Operações"]
   },
 
   "qualidade-bpmn-cep": {
-    badge: "Gestão da Qualidade, BPMN & Controle Estatístico",
-    date: "2026 • UFJF",
+    badge: "Processos, BPMN & Qualidade",
+    date: "2026 · UFJF",
     title: "Mapeamento de Processos (BPMN / SIPOC) e Controle Estatístico de Processos (CEP) — Govalpan & Papirus",
     client: "Estudos Práticos em Gestão da Qualidade — UFJF",
     problem: "Divergências recorrentes entre estoque físico e contábil, perdas por avarias/vencimento e variabilidade operacional nos processos de recepção, armazenagem e expedição.",
@@ -163,8 +158,8 @@ const CASE_STUDIES = {
   },
 
   "valuation-raizen-b3": {
-    badge: "Valuation, WACC, EVA & Estrutura de Capital",
-    date: "2026 • UFJF",
+    badge: "Valuation, WACC & Estrutura de Capital",
+    date: "2026 · UFJF",
     title: "Análise de Estrutura de Capital, WACC, EVA e Alavancagem — Raízen (RAIZ4), Alupar (ALUP11) e Varejo",
     client: "Administração Financeira e Orçamentária II — UFJF",
     problem: "Analisar como decisões de financiamento (emissão de ações em IPO vs. emissão de dívida internacional / Notes de longo prazo), custo de capital e alavancagem impactam a geração ou destruição de valor econômico aos acionistas.",
@@ -180,8 +175,8 @@ const CASE_STUDIES = {
   },
 
   "reciclarte-sustentabilidade": {
-    badge: "Gestão de Projetos, Orçamento & Viabilidade",
-    date: "2024 – 2025 • Fundação Renova / SENAC",
+    badge: "Gestão Orçamentária & Projetos",
+    date: "2024 – 2025 · Fundação Renova / SENAC",
     title: "Captação e Gestão do Projeto Socioambiental Reciclarte (R$ 40,8 mil) & Viabilidade Fotovoltaica",
     client: "Programa Pulsar Jovem pelo Rio Doce (FGPA / Fundação Renova) & SENAC",
     problem: "Estruturar, orçar, aprovar em edital competitivo e executar projetos de impacto socioambiental e eficiência energética com rigor orçamentário e prestação de contas.",
@@ -199,12 +194,14 @@ const CASE_STUDIES = {
 };
 
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Theme Toggle (Dark / Light)
+  const sunSvg = `<svg class="icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>`;
+  const moonSvg = `<svg class="icon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`;
+
   const themeBtn = document.getElementById("themeToggle");
   const savedTheme = localStorage.getItem("jc_portfolio_theme") || "dark";
   if (savedTheme === "light") {
     document.documentElement.setAttribute("data-theme", "light");
-    if (themeBtn) themeBtn.textContent = "🌙";
+    if (themeBtn) themeBtn.innerHTML = moonSvg;
   }
 
   if (themeBtn) {
@@ -213,16 +210,15 @@ document.addEventListener("DOMContentLoaded", () => {
       if (current === "light") {
         document.documentElement.removeAttribute("data-theme");
         localStorage.setItem("jc_portfolio_theme", "dark");
-        themeBtn.textContent = "☀️";
+        themeBtn.innerHTML = sunSvg;
       } else {
         document.documentElement.setAttribute("data-theme", "light");
         localStorage.setItem("jc_portfolio_theme", "light");
-        themeBtn.textContent = "🌙";
+        themeBtn.innerHTML = moonSvg;
       }
     });
   }
 
-  // 2. Project Category Filter
   const filterBtns = document.querySelectorAll(".filter-btn");
   const projectCards = document.querySelectorAll(".project-card");
 
@@ -243,7 +239,6 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // 3. Case Study Modal Logic
   const modal = document.getElementById("caseModal");
   const modalBody = document.getElementById("modalBody");
   const modalClose = document.getElementById("modalClose");
@@ -259,31 +254,32 @@ document.addEventListener("DOMContentLoaded", () => {
       const toolsHtml = data.tools.map((t) => `<span class="tag">${t}</span>`).join("");
 
       modalBody.innerHTML = `
-        <div style="margin-bottom: 12px;">
-          <span class="project-badge badge-ia">${data.badge}</span>
-          <span class="project-date" style="margin-left: 10px;">${data.date}</span>
+        <div style="margin-bottom: 10px; font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">
+          <span style="color: var(--accent); font-weight: 500;">${data.badge}</span>
+          <span style="margin: 0 8px;">·</span>
+          <span>${data.date}</span>
         </div>
-        <h2 style="font-size: 1.45rem; font-weight: 800; margin-bottom: 6px;">${data.title}</h2>
-        <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 18px;">Contexto / Organização: <strong>${data.client}</strong></p>
+        <h2 style="font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; margin-bottom: 6px; color: var(--text-main);">${data.title}</h2>
+        <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 16px;">Organização / Contexto: <strong style="color: var(--text-body);">${data.client}</strong></p>
 
         <div class="modal-section">
-          <h4>1. Desafio & Problema de Negócio</h4>
+          <h4>1. Contexto & Problema de Negócio</h4>
           <p>${data.problem}</p>
         </div>
 
         <div class="modal-section">
-          <h4>2. Solução Técnica & Metodologia Executada</h4>
+          <h4>2. Metodologia & Execução Técnica</h4>
           <ul>${solutionsHtml}</ul>
         </div>
 
         <div class="modal-section">
-          <h4>3. Resultados & Impacto Mensurável</h4>
+          <h4>3. Resultados & Impacto</h4>
           <ul>${resultsHtml}</ul>
         </div>
 
         <div class="modal-section">
-          <h4>4. Tecnologias, Ferramentas & Competências Aplicadas</h4>
-          <div class="skill-tags" style="margin-top: 8px;">${toolsHtml}</div>
+          <h4>4. Tecnologias & Competências</h4>
+          <div style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px;">${toolsHtml}</div>
         </div>
       `;
 
