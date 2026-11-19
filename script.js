@@ -190,6 +190,40 @@ const CASE_STUDIES = {
       "Comprovação de Payback de 3 anos e economia projetada de R$ 7,52 milhões em 25 anos no projeto fotovoltaico do SENAC, e Payback de 8 meses (rentabilidade de 118% a.a.) no projeto Sollutech."
     ],
     tools: ["Gestão de Projetos (PMBOK/Canvas)", "Gestão Orçamentária e Prestação de Contas", "Viabilidade Econômica", "ESG & Economia Circular", "Liderança Comunitária"]
+  },
+
+  "monitoria-matematica-ufjf": {
+    badge: "Monitoria Bolsista · UFJF",
+    date: "05/2022 – 01/2023 · 410h",
+    title: "Monitoria Acadêmica (Bolsista) em Matemática Básica — Departamento de Economia (UFJF-GV)",
+    client: "Universidade Federal de Juiz de Fora — Campus Governador Valadares (Orientação: Prof. Willian Vieira de Paula)",
+    problem: "Apontar suporte quantitativo contínuo aos ingressantes dos cursos de Administração e Ciências Econômicas na transição do ensino médio para os fundamentos matemáticos aplicados às disciplinas financeiras e estatísticas.",
+    solution: [
+      "Seleção via Processo Seletivo PROGRAD: Atuação como Monitor Bolsista no Programa de Monitoria de Matemática Básica vinculado ao Departamento de Economia.",
+      "Plantões & Resolução Quantitativa: Atendimento presencial regular de dúvidas, acompanhamento de listas de exercícios e esclarecimento passo a passo de conteúdos numéricos.",
+      "Didatização de Conceitos: Comunicação clara de fundamentos lógicos, álgebra básica e modelagem elementar aplicados a finanças e gestão."
+    ],
+    results: [
+      "Cumprimento integral de 410 horas oficiais certificadas pela Pró-Reitoria de Graduação (PROGRAD/UFJF).",
+      "Consolidação de base quantitativa que sustentou avanços posteriores em Estatística, Econometria e Ciência de Dados."
+    ],
+    tools: ["Matemática Aplicada", "Análise Quantitativa", "Raciocínio Lógico", "Comunicação Didática", "Resolução de Problemas"]
+  },
+
+  "extensao-que-tal-doar-ufjf": {
+    badge: "Extensão Universitária · PROEX",
+    date: "08/2024 – 09/2024 · 16h",
+    title: "Comissão Organizadora de Extensão — Campanha “Que tal doar?” (UFJF-GV)",
+    client: "Universidade Federal de Juiz de Fora — ICSA / PROEX (Coordenação: Profª Solange Riveli de Oliveira)",
+    problem: "Mobilizar a comunidade acadêmica e externa de Governador Valadares em torno de uma campanha solidária virtual de arrecadação com coordenação de comunicação e prazos curtos.",
+    solution: [
+      "Planejamento Operacional & Logístico: Organização das frentes de trabalho dentro da comissão organizadora durante o período de 16/08/2024 a 13/09/2024.",
+      "Divulgação Digital & Engajamento: Alinhamento de fluxos de comunicação, materiais virtuais e mobilização comunitária integrada ao ICSA/UFJF-GV."
+    ],
+    results: [
+      "Execução completa da campanha dentro do calendário institucional e certificação oficial de 16 horas pela Pró-Reitoria de Extensão (PROEX/UFJF)."
+    ],
+    tools: ["Gestão de Projetos", "Organização de Eventos", "Comunicação Institucional", "Trabalho em Equipe", "Responsabilidade Social"]
   }
 };
 
