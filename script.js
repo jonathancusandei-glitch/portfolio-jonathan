@@ -8,37 +8,37 @@ const PROFILE_LINKS = {
 };
 
 const CASE_STUDIES = {
-  "vale-silvestre": {
+  "hotelaria-funil-ia": {
     badge: "Revenue Operations & Dados",
     date: "Out/2026 – Atual",
-    title: "Auditoria de Funil Comercial/IA, Integração de Sistemas & Catálogo Web — Pousada Vale Silvestre Eco Park",
-    client: "Pousada Vale Silvestre Eco Park (Hotelaria, Eventos & Lazer)",
-    problem: "A operação hoteleira contava com alto volume de atendimentos automatizados via IA (Sophia AI / AskSuite), porém enfrentava baixa conversão das cotações geradas à noite, custos elevados com disparos de templates de WhatsApp (categoria Marketing vs. Utilidade) e risco de overbooking pela falta de integração fluida entre o motor de reservas, PMS e atendimento.",
+    title: "Auditoria de Funil Comercial/IA, Integração de Sistemas & Catálogo Web — Operação Hoteleira (Eco Park Demo)",
+    client: "Operação de Hotelaria, Eventos & Lazer — Eco Park (Cliente Anonimizado)",
+    problem: "A operação hoteleira contava com alto volume de atendimentos automatizados via IA conversacional 24/7 no WhatsApp, porém enfrentava baixa conversão das cotações geradas à noite, custos elevados com disparos de templates da API oficial (categoria Marketing vs. Utilidade) e risco de overbooking pela falta de integração fluida entre o motor de reservas, PMS e atendimento.",
     solution: [
-      "Auditoria de Dados e Funil Comercial: Extração e cruzamento completo das bases de atendimento da plataforma AskSuite (2.913 atendimentos auditados e 1.396 oportunidades qualificadas analisadas).",
-      "Reengenharia de Processos e Sistemas: Estruturação do fluxo operacional integrando PMS FastHotel, ERP/Motor Desbravador, AskSuite (Sophia AI) e diretório digital concierge InnCard (inncard.app) com trava anti-overbooking.",
+      "Auditoria de Dados e Funil Comercial: Extração e cruzamento completo das bases históricas de atendimento via IA (2.913 atendimentos auditados e 1.396 oportunidades qualificadas analisadas).",
+      "Reengenharia de Processos e Sistemas: Estruturação do fluxo operacional integrando motor de reservas, PMS, ERP hoteleiro, agente de IA e diretório digital concierge com trava anti-overbooking.",
       "Otimização de Custos de API Meta (WhatsApp): Redesenho da estratégia de templates (migração estratégica de mensagens para janela de 24h e templates de Utilidade, reduzindo em até 4x o custo por disparo).",
-      "Desenvolvimento de Sistemas Web Próprios: Construção e deploy no Netlify do Site Catálogo Interativo de Hospedagem e Lazer integrado ao WhatsApp, além do Sistema Gerador de Cartões de Consumo (01 a 200) com QR Codes e Painel de Teste de Comandas para o ERP Desbravador."
+      "Desenvolvimento de Sistemas Web Próprios: Construção e deploy no Netlify do Site Catálogo Interativo de Hospedagem e Lazer integrado ao WhatsApp, além de Sistema Gerador de Cartões de Consumo (01 a 200) com QR Codes e painel operacional de comandas integrado ao ERP."
     ],
     results: [
       "R$ 1.551.930,21 em intenção de compra represada diagnosticada e organizada em esteira de recuperação comercial.",
-      "Identificação de que 70% da demanda qualificada ocorria no período noturno sem follow-up ativo na manhã seguinte.",
-      "Unificação e higienização da base histórica de clientes (Clientes_AskSuite_Unificado.xlsx) para campanhas segmentadas.",
+      "Identificação de que cerca de 70% da demanda qualificada ocorria no período noturno sem follow-up ativo na manhã seguinte.",
+      "Unificação e higienização da base histórica de clientes em Excel para campanhas segmentadas e resgate ativo.",
       "Padronização de 200 cartões de consumo físico/digital via QR Code integrados à operação do parque e restaurante."
     ],
-    tools: ["Análise de Dados", "Excel Avançado", "AskSuite (Sophia AI)", "ERP Desbravador", "PMS FastHotel", "InnCard", "HTML5/CSS3/JS", "Netlify", "WhatsApp Business API"],
+    tools: ["Análise de Dados", "Excel Avançado", "IA Conversacional", "ERP & PMS Hoteleiro", "Concierge QR Code", "HTML5/CSS3/JS", "Netlify", "WhatsApp Business API"],
     repos: [{ label: "Repositório Anonimizado (Funil & API WhatsApp)", url: "https://github.com/jonathancusandei-glitch/auditoria-funil-vendas-ia-demo" }]
   },
 
   "agente-juridico": {
     badge: "Automação Python & API REST",
     date: "Set/2026",
-    title: "Arquitetura de Agentes de IA & Automação de Contratos via ZapSign — Escritório Dr. Rafael Siqueira",
-    client: "Escritório de Advocacia Dr. Rafael Siqueira Rodrigues",
-    problem: "O escritório recebia demandas recorrentes no WhatsApp para áreas específicas (Direito Médico/Auxílio-Moradia na Residência, Ações Indenizatórias Samarco e Direito Civil/Família), exigindo triagem manual demorada, coleta repetitiva de documentos e preenchimento manual de procurações e contratos.",
+    title: "Arquitetura de Agentes de IA & Automação de Contratos via ZapSign — Escritório de Advocacia",
+    client: "Escritório de Advocacia Multiárea (Cliente Anonimizado)",
+    problem: "O escritório recebia demandas recorrentes no WhatsApp para áreas específicas (Direito Médico/Residência, Ações Indenizatórias e Direito Civil/Família), exigindo triagem manual demorada, coleta repetitiva de documentos e preenchimento manual de procurações e contratos.",
     solution: [
       "Arquitetura Multi-Agente de IA: Criação de um Agente Orquestrador de WhatsApp aliado a Subagentes Especialistas com prompts estruturados para qualificar cada caso jurídico com empatia e precisão técnica.",
-      "Automação Documental em Python: Desenvolvimento de script automatizado (processar_cliente.py com biblioteca pyfpdf) que recebe os dados coletados na triagem e gera instantaneamente a Procuração Ad Judicia e o Contrato de Honorários em PDF.",
+      "Automação Documental em Python: Desenvolvimento de script modular (com biblioteca pyfpdf) que recebe os dados estruturados da triagem e gera instantaneamente a Procuração Ad Judicia e o Contrato de Honorários em PDF.",
       "Integração via API com ZapSign: Conexão direta com a API REST da ZapSign para upload do PDF e geração imediata do link de assinatura digital enviado ao cliente no próprio WhatsApp."
     ],
     results: [
@@ -74,11 +74,11 @@ const CASE_STUDIES = {
     badge: "Marketing Analytics & Automação",
     date: "2025 – 2026",
     title: "Business Intelligence para Tráfego Pago (Meta Ads API) & Pipeline Automatizado de SEO Local (GMN)",
-    client: "DANAY (Brand & Beachwear), Helton Fontes, Redes de Supermercados & Clínicas",
+    client: "Marcas de E-commerce, Redes Supermercadistas & Clínicas (Clientes Anonimizados)",
     problem: "Necessidade de otimizar o Retorno sobre Investimento (ROAS/CPA) em campanhas de Meta Ads com análise granular de dados e escalar o posicionamento orgânico local no Google Meu Negócio (GMN) para redes varejistas e clínicas.",
     solution: [
-      "Extração e BI de Campanhas Meta Ads: Desenvolvimento de scripts em Python (fetch_meta_ads.py e parse_ads.py) integrados à API da Meta para extração de métricas de campanhas (impressões, CTR, CPC, conversões, custo por mensagem) e geração de relatórios executivos para marcas como DANAY e Helton Fontes.",
-      "Pipeline Automatizado de SEO Local (GMN): Criação de ferramenta em Python + Playwright + banco SQLite (prospector.db) para auditoria local e injeção automatizada de metadados EXIF e coordenadas GPS em ativos visuais (aplicado em redes como Supermercados Costão em GV, Caratinga, Ipatinga e Manhuaçu, e Archimedes Supermercado).",
+      "Extração e BI de Campanhas Meta Ads: Desenvolvimento de scripts modulares em Python integrados à Graph API da Meta para extração de métricas de campanhas (impressões, CTR, CPC, conversões, custo por mensagem e ROAS) e geração de relatórios executivos para operações de e-commerce e serviços locais.",
+      "Pipeline Automatizado de SEO Local (GMN): Criação de ferramenta em Python + Playwright + banco SQLite para auditoria local e injeção automatizada de metadados EXIF e coordenadas GPS em ativos visuais para múltiplas filiais de redes varejistas e clínicas em Minas Gerais.",
       "Desenvolvimento Web de Alta Conversão: Criação de mais de 10 Landing Pages otimizadas para clínicas de estética e negócios locais."
     ],
     results: [
@@ -153,8 +153,8 @@ const CASE_STUDIES = {
   "qualidade-bpmn-cep": {
     badge: "Processos, BPMN & Qualidade",
     date: "2026 · UFJF",
-    title: "Mapeamento de Processos (BPMN / SIPOC) e Controle Estatístico de Processos (CEP) — Govalpan & Papirus",
-    client: "Estudos Práticos em Gestão da Qualidade — UFJF",
+    title: "Mapeamento de Processos (BPMN / SIPOC) e Controle Estatístico de Processos (CEP) — Indústria & Varejo (Estudo Anonimizado)",
+    client: "Estudos Práticos em Gestão da Qualidade — UFJF (Dados Anonimizados)",
     problem: "Divergências recorrentes entre estoque físico e contábil, perdas por avarias/vencimento e variabilidade operacional nos processos de recepção, armazenagem e expedição.",
     solution: [
       "Modelagem de Processos de Negócio: Mapeamento completo AS-IS / TO-BE utilizando notação BPMN (Camunda/Bizagi) e matriz SIPOC (Suppliers, Inputs, Process, Outputs, Customers).",
