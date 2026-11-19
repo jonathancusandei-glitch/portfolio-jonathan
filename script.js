@@ -1,5 +1,6 @@
 const PROFILE_LINKS = {
   linkedin: "https://www.linkedin.com/in/jonathancusandei/",
+  github: "https://github.com/jonathancusandei-glitch",
   instagram: "https://www.instagram.com/jonathan.campos.c/",
   whatsapp: "https://wa.me/5533984219646",
   email: "mailto:jonathancusandei@gmail.com",
@@ -25,7 +26,8 @@ const CASE_STUDIES = {
       "Unificação e higienização da base histórica de clientes (Clientes_AskSuite_Unificado.xlsx) para campanhas segmentadas.",
       "Padronização de 200 cartões de consumo físico/digital via QR Code integrados à operação do parque e restaurante."
     ],
-    tools: ["Análise de Dados", "Excel Avançado", "AskSuite (Sophia AI)", "ERP Desbravador", "PMS FastHotel", "InnCard", "HTML5/CSS3/JS", "Netlify", "WhatsApp Business API"]
+    tools: ["Análise de Dados", "Excel Avançado", "AskSuite (Sophia AI)", "ERP Desbravador", "PMS FastHotel", "InnCard", "HTML5/CSS3/JS", "Netlify", "WhatsApp Business API"],
+    repos: [{ label: "Repositório Anonimizado (Funil & API WhatsApp)", url: "https://github.com/jonathancusandei-glitch/auditoria-funil-vendas-ia-demo" }]
   },
 
   "agente-juridico": {
@@ -44,7 +46,8 @@ const CASE_STUDIES = {
       "Eliminação de erros manuais de digitação de CPF, endereço e cláusulas específicas de honorários.",
       "Aumento da taxa de fechamento no primeiro contato graças à assinatura digital imediata pelo celular."
     ],
-    tools: ["Python", "pyfpdf", "API REST ZapSign", "Agentes de IA (LLMs)", "Engenharia de Prompt", "Automação de WhatsApp", "JSON/Webhooks"]
+    tools: ["Python", "pyfpdf", "API REST ZapSign", "Agentes de IA (LLMs)", "Engenharia de Prompt", "Automação de WhatsApp", "JSON/Webhooks"],
+    repos: [{ label: "Template Python + ZapSign & n8n (Sanitizado)", url: "https://github.com/jonathancusandei-glitch/automacao-juridica-zapsign-n8n" }]
   },
 
   "gv-digital-n8n": {
@@ -63,7 +66,8 @@ const CASE_STUDIES = {
       "Rastreabilidade ponta a ponta do funil de vendas desde a captação até o pós-venda.",
       "Arquitetura modular reutilizável para múltiplos nichos (saúde, estética, varejo e serviços)."
     ],
-    tools: ["n8n", "APIs REST", "Webhooks", "Python (Telethon)", "DeskcommCRM", "JavaScript", "SQLite/PostgreSQL", "WhatsApp API"]
+    tools: ["n8n", "APIs REST", "Webhooks", "Python (Telethon)", "DeskcommCRM", "JavaScript", "SQLite/PostgreSQL", "WhatsApp API"],
+    repos: [{ label: "Workflows n8n Multimodais & Redis/Supabase", url: "https://github.com/jonathancusandei-glitch/automacao-juridica-zapsign-n8n" }]
   },
 
   "trafego-seo-gmn": {
@@ -81,7 +85,11 @@ const CASE_STUDIES = {
       "Tomada de decisão orientada por dados reais da API do Meta Ads, otimizando alocação de orçamento entre campanhas institucionais e de conversão direta.",
       "Automação completa do processo de otimização semântica e geográfica (SEO Local) para múltiplas filiais simultaneamente."
     ],
-    tools: ["Meta Ads (Gerenciador & API)", "Python", "Playwright", "SQLite", "BI & Análise de Métricas", "Google Meu Negócio (SEO Local)", "HTML/CSS/JS"]
+    tools: ["Meta Ads (Gerenciador & API)", "Python", "Playwright", "SQLite", "BI & Análise de Métricas", "Google Meu Negócio (SEO Local)", "HTML/CSS/JS"],
+    repos: [
+      { label: "Meta Ads BI (Python Demo)", url: "https://github.com/jonathancusandei-glitch/meta-ads-bi-python" },
+      { label: "Pipeline SEO Local & EXIF (SQLite)", url: "https://github.com/jonathancusandei-glitch/seo-local-exif-pipeline" }
+    ]
   },
 
   "artigo-recuperacao-b3": {
@@ -99,7 +107,8 @@ const CASE_STUDIES = {
       "Demonstração empírica da dicotomia entre reestruturação meramente financeira (haircuts e conversão de dívida que inflam artificialmente a Margem Líquida no ano da homologação, como em AMER3 em 2024) e recuperação operacional genuína (sustentada por geração de caixa e Margem EBITDA consistente, como na infraestrutura de LIGT3).",
       "Artigo estruturado com padrão acadêmico rigoroso para submissão científica."
     ],
-    tools: ["Análise de Demonstrações Financeiras", "Indicadores de Liquidez/Solvência", "EBITDA / ROA / ROE", "B3 / CVM", "Excel Avançado", "Pesquisa Quantitativa"]
+    tools: ["Análise de Demonstrações Financeiras", "Indicadores de Liquidez/Solvência", "EBITDA / ROA / ROE", "B3 / CVM", "Excel Avançado", "Pesquisa Quantitativa"],
+    repos: [{ label: "Análise Financeira B3 em Python (Dados CVM)", url: "https://github.com/jonathancusandei-glitch/recuperacao-judicial-b3-analise" }]
   },
 
   "econometria-banco-horizonte": {
@@ -118,7 +127,8 @@ const CASE_STUDIES = {
       "Modelo final altamente explicativo e robusto: R² = 78,90% (R² ajustado = 77,91%), Estatística F(8, 171) = 79,92 (p < 0,001).",
       "Identificação precisa dos preditores estatisticamente significativos (p < 0,001): Renda Mensal (+R$ 5,70 investidos por R$ 1 de renda), Conhecimento Financeiro (+R$ 4.000,15 por ponto na escala) e Idade (+R$ 530,72 por ano), além da recomendação estratégica de realocar verba de campanhas genéricas para educação financeira."
     ],
-    tools: ["Jamovi", "Python (statsmodels / pandas)", "Regressão Linear Múltipla", "Teste VIF / Shapiro-Wilk", "Estatística Inferencial", "Tomada de Decisão Baseada em Dados"]
+    tools: ["Jamovi", "Python (statsmodels / pandas)", "Regressão Linear Múltipla", "Teste VIF / Shapiro-Wilk", "Estatística Inferencial", "Tomada de Decisão Baseada em Dados"],
+    repos: [{ label: "Econometria MQO & Logit ROC em Python", url: "https://github.com/jonathancusandei-glitch/econometria-jamovi-python-ufjf" }]
   },
 
   "tcc-startup-nourish": {
@@ -136,7 +146,8 @@ const CASE_STUDIES = {
       "Validação empírica da demanda local e comprovação da viabilidade econômico-financeira do modelo híbrido (restaurante físico + delivery programado e assinaturas).",
       "Trabalho de Conclusão de Curso (TCC) apresentado e aprovado pela banca avaliadora em 12 de novembro de 2026 no Bacharelado em Administração da UFJF."
     ],
-    tools: ["Plano de Negócios", "Viabilidade Financeira (VPL, TIR, Payback)", "Pesquisa de Mercado (N=156)", "Python (Análise de Dados)", "Business Model Canvas", "Engenharia de Operações"]
+    tools: ["Plano de Negócios", "Viabilidade Financeira (VPL, TIR, Payback)", "Pesquisa de Mercado (N=156)", "Python (Análise de Dados)", "Business Model Canvas", "Engenharia de Operações"],
+    repos: [{ label: "Pesquisa N=156 (Anonimizada) & Modelagem VPL/TIR", url: "https://github.com/jonathancusandei-glitch/tcc-viabilidade-startup-nourish" }]
   },
 
   "qualidade-bpmn-cep": {
@@ -154,7 +165,8 @@ const CASE_STUDIES = {
       "Identificação das causas-raiz críticas responsáveis pela maior parte das divergências de inventário.",
       "Padronização de Procedimentos Operacionais Padrão (POP) e pontos de verificação no recebimento e expedição."
     ],
-    tools: ["BPMN (Modelagem de Processos)", "Matriz SIPOC", "Controle Estatístico de Processos (CEP)", "Gráfico de Pareto & Ishikawa", "Gestão de Estoques", "Melhoria Contínua"]
+    tools: ["BPMN (Modelagem de Processos)", "Matriz SIPOC", "Controle Estatístico de Processos (CEP)", "Gráfico de Pareto & Ishikawa", "Gestão de Estoques", "Melhoria Contínua"],
+    repos: [{ label: "BPMN 2.0, SIPOC, Pareto & CEP (Anonimizado)", url: "https://github.com/jonathancusandei-glitch/qualidade-processos-bpmn-cep" }]
   },
 
   "valuation-raizen-b3": {
@@ -171,7 +183,8 @@ const CASE_STUDIES = {
       "Diagnóstico técnico completo sobre o trade-off entre benefício fiscal da dívida e risco de insolvência em cenários de taxa Selic elevada.",
       "Avaliação fundamentada da criação de valor (ROIC vs. WACC) em setores intensivos em capital."
     ],
-    tools: ["WACC & ROIC", "Economic Value Added (EVA)", "Alavancagem Operacional e Financeira", "Análise de ITR / DFP / Prospecto IPO", "Finanças Corporativas"]
+    tools: ["WACC & ROIC", "Economic Value Added (EVA)", "Alavancagem Operacional e Financeira", "Análise de ITR / DFP / Prospecto IPO", "Finanças Corporativas"],
+    repos: [{ label: "Modelos WACC, CAPM, GAF & B3 em Python", url: "https://github.com/jonathancusandei-glitch/valuation-estrutura-capital-b3" }]
   },
 
   "reciclarte-sustentabilidade": {
@@ -286,6 +299,13 @@ document.addEventListener("DOMContentLoaded", () => {
       const solutionsHtml = data.solution.map((item) => `<li>${item}</li>`).join("");
       const resultsHtml = data.results.map((item) => `<li><strong>${item}</strong></li>`).join("");
       const toolsHtml = data.tools.map((t) => `<span class="tag">${t}</span>`).join("");
+      const reposHtml = (data.repos && data.repos.length)
+        ? `<div class="modal-repo-bar">${data.repos.map((r) => `
+            <a href="${r.url}" target="_blank" rel="noopener" class="btn btn-outline btn-sm">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+              <span>${r.label} ↗</span>
+            </a>`).join("")}</div>`
+        : "";
 
       modalBody.innerHTML = `
         <div style="margin-bottom: 10px; font-family: var(--font-mono); font-size: 0.76rem; color: var(--text-muted);">
@@ -295,6 +315,7 @@ document.addEventListener("DOMContentLoaded", () => {
         </div>
         <h2 style="font-family: var(--font-serif); font-size: 1.6rem; font-weight: 500; margin-bottom: 6px; color: var(--text-main);">${data.title}</h2>
         <p style="font-size: 0.86rem; color: var(--text-muted); margin-bottom: 16px;">Organização / Contexto: <strong style="color: var(--text-body);">${data.client}</strong></p>
+        ${reposHtml}
 
         <div class="modal-section">
           <h4>1. Contexto & Problema de Negócio</h4>
